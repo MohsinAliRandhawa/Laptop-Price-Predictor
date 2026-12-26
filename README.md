@@ -1,7 +1,5 @@
 # 💻 Laptop Price Predictor — AI-Powered Market Intelligence Tool
 
-![Laptop Price Predictor](assets/laptop-price-predictor.png)
-
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-red?logo=streamlit&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML%20Model-orange?logo=scikitlearn&logoColor=white)
